@@ -36,7 +36,7 @@ The system follows a modular architecture:
 
 Clone the repository:
 
-git clone https://github.com/your-username/cyber-intelligence-system.git  
+git clone https://github.com/arthurdnz-dev/Cyber-Automation-Intelligence-System.git  
 cd cyber-intelligence-system
 
 Install dependencies:
