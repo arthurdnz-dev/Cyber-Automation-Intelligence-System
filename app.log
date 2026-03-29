@@ -1,0 +1,9 @@
+2026-03-29 01:35:39,975 | INFO | Tentativa de login: admin
+2026-03-29 01:37:16,412 | INFO | Tentativa de login: admin
+2026-03-29 01:37:27,354 | INFO | Tentativa de login: admin
+2026-03-29 01:44:14,347 | INFO | Tentativa de login: admin
+2026-03-29 01:47:33,270 | INFO | Usuário admin analisando URL: https://example.com
+2026-03-29 01:51:45,538 | INFO | Tentativa de login: admin
+2026-03-29 01:52:24,893 | INFO | Usuário admin analisando URL: https://example.com
+2026-03-29 01:56:04,253 | INFO | Tentativa de login: admin
+2026-03-29 01:56:35,480 | INFO | Usuário admin analisando URL: https://example.com
